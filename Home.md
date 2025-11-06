@@ -3,13 +3,12 @@
 
 `Table of Contents:`
 > 1. DormDeals Overview
-> 2. [Architecture](https://github.com/Triarite/DormDeals/wiki/Architecture)
-> 3. UX Flow
-> 4. Database Schema
-> 5. Metrics
-> 6. API Documentation
-> 7. Backend Services
-
+> 2. [API Documentation](https://github.com/Triarite/DormDeals/wiki/API-Documentation)
+> 3. [Architecture](https://github.com/Triarite/DormDeals/wiki/Architecture)
+> 3. [Backend Services](https://github.com/Triarite/DormDeals/wiki/Backend-Services)
+> 4. [Database Schema](https://github.com/Triarite/DormDeals/wiki/Database-Schema)
+> 5. [Metrics](https://github.com/Triarite/DormDeals/wiki/Metrics)
+> 6. [UX Flow](https://github.com/Triarite/DormDeals/wiki/UX-Flow)
 
 ***
 ### DormDeals Overview
