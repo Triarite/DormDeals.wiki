@@ -13,18 +13,18 @@
 ***
 ### DormDeals Overview
 
- Purpose:  DormDeals serves as a secure marketplace for students, by students. We aim to alleviate the uncertainty that may come with traditional 'buy and meet up' apps on the market. _DormDeals uses URI email verification _ to make the app secure for students and recent alumni. Additionally, providing secure payment and meetup confirmation.
+** Purpose: ** DormDeals serves as a secure marketplace for students, by students. We aim to alleviate the uncertainty that may come with traditional 'buy and meet up' apps on the market. _DormDeals uses URI email verification _ to make the app secure for students and recent alumni. Additionally, providing secure payment and meetup confirmation.
 
-## Description: DormDeals is a college marketplace that gives users the ability to buy and sell college essentials such as textbooks, furniture, kitchenware, and electronics. The app centers around security and peace of mind with student email verification, secure payment, and confirmation of meetup for both buyer and seller.
+**Description:** DormDeals is a college marketplace that gives users the ability to buy and sell college essentials such as textbooks, furniture, kitchenware, and electronics. The app centers around security and peace of mind with student email verification, secure payment, and confirmation of meetup for both buyer and seller.
 
-## Main features:
+** Main features:**
 * Browsing listing page for listings
 * Listing items as a seller
 * Purchasing listings as a buyer
 * Secure payment through the app
 
 
-##Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+**Technologies used: **
 * Flutterflow (Frontend and UI design)
 * Firebase (Collecting app analytics)
 * Firestore (Backend storage of user information)
