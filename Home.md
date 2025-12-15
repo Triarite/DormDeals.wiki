@@ -1,6 +1,7 @@
 ### Welcome to the DormDeals wiki!
 
 
+
 `Table of Contents:`
 > 1. DormDeals Overview
 > 2. [API Documentation](https://github.com/Triarite/DormDeals/wiki/API-Documentation)
