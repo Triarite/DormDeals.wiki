@@ -25,3 +25,7 @@
 
 
 ##Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+* Flutterflow (Frontend and UI design)
+* Firebase (Collecting app analytics)
+* Firestore (Backend storage of user information)
+* Dart (Custom and cloud functions)
