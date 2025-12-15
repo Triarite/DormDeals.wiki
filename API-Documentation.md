@@ -1,7 +1,30 @@
-Purpose: Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
+## Purpose
+This page documents the external Web API and related cloud‑function logic used by DormDeals. The app integrates the Google Gemini API to generate AI‑assisted listing content, specifically a suggested price and description based on the product’s name and image on the Sell page.​
 
-API Endpoints: List of API endpoints with descriptions of their purpose.
+### API Endpoints
+External API: Google Gemini generateContent
 
-Request and Response Formats: Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
+Base URL: https://generativelanguage.googleapis.com (Google Gemini Developer API).​
 
-Authentication: Description of any authentication mechanisms used (e.g. API keys and how they are managed).
+Endpoint: POST [/v1beta/models/gemini-1.5-flash-latest:generateContent](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyCm7d04VUUiSCYA7pCitWhF7FTr2PR9b84)
+
+Request Method: POST.
+
+### Purpose:
+
+Accepts a prompt containing the product name and image. 
+Returns AI‑generated text used to suggest:
+
+* A recommended price range.
+* A more detailed and appealing product description for the listing.
+
+### Request and Response Formats
+Method: POST.​
+
+URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyCm7d04VUUiSCYA7pCitWhF7FTr2PR9b84
+
+Headers: 
+
+* Content-Type: application/json
+
+* x-goog-api-key:AIzaSyCm7d04VUUiSCYA7pCitWhF7FTr2PR9b84.​
