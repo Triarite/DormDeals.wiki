@@ -3,7 +3,7 @@ This page provides a detailed overview of the DormDeals Marketplace system archi
 
 ## Architecture Diagram
 
----placeholder---
+![alt](https://private-user-images.githubusercontent.com/157398414/527140626-9fad2064-ac59-4806-908c-4eb705500562.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjU4OTk1NzQsIm5iZiI6MTc2NTg5OTI3NCwicGF0aCI6Ii8xNTczOTg0MTQvNTI3MTQwNjI2LTlmYWQyMDY0LWFjNTktNDgwNi05MDhjLTRlYjcwNTUwMDU2Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTIxNlQxNTM0MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kYjJjYWNjYjFlMTI5NWIxMGJhOTY1NWE4NGE2ZDY1NDkyOTc3OGZhODBiZGU5NmIzM2IyOWVlZTY0OTFiMWNiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.uUS7XpeEvNNWmkGoSe9WIPOIh71jZKTHLKHdTriv-zo)
             
 ## Frontend Architecture
 The frontend of DormDeals is built using Flutter, allowing cross-platform deployment and a consistent UI. The architecture follows a component-based structure with modular widgets and functions for maintainability and reuse.
