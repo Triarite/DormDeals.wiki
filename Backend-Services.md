@@ -120,7 +120,7 @@ Firestore is the primary data store, and security rules are managed through Flut
 * Each key goal (e.g., successful listing creation or completed purchase) is logged as a dedicated custom event, and its completion rate is computed as conversions divided by total eligible sessions or users.​
 
 
-A/B Testing
+### A/B Testing
 DormDeals uses A/B Testing to experiment with UI changes aimed at increasing trust and engagement on campus.​
 
 **Profile Photo Prompt Experiment**
