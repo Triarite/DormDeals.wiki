@@ -1,7 +1,10 @@
 ## Purpose
 This page documents the external Web API and related cloud‑function logic used by DormDeals. The app integrates the Google Gemini API to generate AI‑assisted listing content, specifically a suggested price and description based on the product’s name and image on the Sell page.​
 
-### API Endpoints
+
+***
+
+### API Endpoints:
 External API: Google Gemini generateContent
 
 Base URL: https://generativelanguage.googleapis.com (Google Gemini Developer API).​
@@ -28,3 +31,22 @@ Headers:
 * Content-Type: application/json
 
 * x-goog-api-key:AIzaSyCm7d04VUUiSCYA7pCitWhF7FTr2PR9b84.​
+* Body
+```json
+{
+  "contents": [
+    {
+      "parts": [
+        {
+          "text": "Guess the price of the item based on the title and image, and ONLY return a simple int or float with NO other text. Title: <title>."
+        },
+        {
+          "inlineData": {
+            "mimeType": "image/jpeg",
+            "data": "<image>"
+          }
+        }
+      ]
+    }
+  ]
+}
