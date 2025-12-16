@@ -10,11 +10,45 @@ Database Diagram
 *  One document per authenticated user.
 
 * Stores identity, contact, and simple engagement metrics (e.g., login_count).​
+```js
+{
+  "title": "User",
+  "type": "object",
+  "properties": {
+    "created_time": { "type": "string", "format": "date-time" },
+    "display_name": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "login_count": { "type": "integer", "minimum": 0 },
+    "uid": { "type": "string" }
+  },
+  "required": ["display_name", "email", "uid"]
+}
+```
+
+
 
 **Products**
 * One document per item listing.
 
 * Stores metadata such as title, category, description, price, owner references, created timestamp, and product image URL.​
+
+```js
+{
+  "title": "Product",
+  "type": "object",
+  "properties": {
+    "category": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "description": { "type": "string" },
+    "image": { "type": "string", "format": "uri" },
+    "owner_ref": { "type": "string" },
+    "owner_uid": { "type": "string" },
+    "price": { "type": "number" },
+    "title": { "type": "string" }
+  },
+  "required": ["category", "created_at", "image", "owner_uid", "price", "title"]
+}
+```
 
 **Chats**
 * One document per 1:1 conversation between two users.​
@@ -22,16 +56,89 @@ Database Diagram
 * Contains references to participants, last message metadata, and usernames array.
 
 * Has a ChatMessages subcollection with one document per message in the conversation.​
+```js
+{
+  "title": "Chat",
+  "type": "object",
+  "properties": {
+    "LastMessageTime": { "type": "string", "format": "date-time" },
+    "UserRef1_Chat": { "type": "string" },
+    "UserRef2_Chat": { "type": "string" },
+    "usernames": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2,
+      "maxItems": 2
+    }
+  },
+  "required": ["LastMessageTime", "UserRef1_Chat", "UserRef2_Chat", "usernames"]
+}
+```
+```js
+{
+  "title": "ChatMessage",
+  "type": "object",
+  "properties": {
+    "Message": {
+      "type": "string",
+      "description": "Text content of the chat message."
+    },
+    "MessageTimestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the message was sent (server timestamp)."
+    },
+    "NameofSender": {
+      "type": "string",
+      "description": "Display name of the user who sent the message."
+    },
+    "Sentby": {
+      "type": "string",
+      "description": "Reference path to the user document of the sender (e.g. `/users/{uid}`)."
+    }
+  },
+  "required": ["Message", "MessageTimestamp", "NameofSender", "Sentby"]
+}
+```
+
+
 
 **nps_responses**
 * One document per NPS survey submission.​
 
 * Captures score, optional follow‑up question text, timestamp, and respondent email.
 
+```js
+{
+  "title": "NpsResponse",
+  "type": "object",
+  "properties": {
+    "Question2": { "type": "string" },
+    "score": { "type": "integer", "minimum": 0, "maximum": 10 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "userEmail": { "type": "string", "format": "email" }
+  },
+  "required": ["score", "timestamp", "userEmail"]
+}
+```
+
 **nps_summary**
 * Aggregated NPS metrics for quick display.
 
 * latest document stores current overall NPS score, total responses, and last update timestamp.​
+
+```js
+{
+  "title": "NpsSummary",
+  "type": "object",
+  "properties": {
+    "npsScore": { "type": "number" },
+    "npsTotal": { "type": "integer", "minimum": 0 },
+    "updatedAt": { "type": "string", "format": "date-time" }
+  },
+  "required": ["npsScore", "npsTotal", "updatedAt"]
+}
+```
 
 ### Fields and Data Types
 Cloud Firestore supports core JSON‑compatible data types such as string, number, boolean, timestamp, array, and document reference used throughout this schema.​
@@ -98,6 +205,4 @@ Cloud Firestore supports core JSON‑compatible data types such as string, numbe
 
 * updatedAt: timestamp – When the summary was last recalculated.​
 
-### JSON Schema
-Below is a 305Soft‑style JSON Schema representation for each top‑level collection.​
 
