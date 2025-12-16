@@ -31,5 +31,4 @@
 ### Metric 6 – Time From Last Login (Retention)
 
 * Last login timestamps are stored per user (e.g., in /users or as an Analytics user property) and compared with current session time.​
-
 * Longer time since last login flags users at risk of churn, while shorter intervals indicate healthy retention.
