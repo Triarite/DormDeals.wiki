@@ -24,7 +24,7 @@
 
 ### Metric 5 – Goal Completion Rate (Task Success)
 
-* Each golden path event (e.g., listing creation, purchase completion) is logged as an event in Analytics, along with the time taken to complete the task from the user’s first relevant action (e.g., opening the “Create Listing” screen) to the goal event firing.
+* Each golden path event (e.g., listing creation, purchase completion) is logged as an event in Flutterflow and Analytics, along with the time taken to complete the task from the user’s first relevant action (e.g., opening the “Create Listing” screen) to the goal event firing.
 
 * Goal Completion Rate = number of goal events / number of eligible sessions or users, showing how well users complete key marketplace tasks and how long it typically takes to complete a listing from start to finish (e.g., median/average “time to complete listing”).
 
